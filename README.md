@@ -93,6 +93,7 @@ Currently, SQFMI stopped shipping watchy's so here's alternative from other supp
 - [Squaro](https://github.com/Cqoicebordel/Watchfaces/tree/main/Squaro)
 - [BinaryBlocks](https://github.com/Cqoicebordel/Watchfaces/tree/main/BinaryBlocks)
 - [Squarbital](https://github.com/Cqoicebordel/Watchfaces/tree/main/Squarbital)
+- [Papier](https://github.com/Norulab/watchy-papier)
 
 </details>
 
